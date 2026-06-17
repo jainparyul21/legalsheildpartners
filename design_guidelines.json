@@ -1,0 +1,145 @@
+{
+  "theme": "LIGHT",
+  "archetype": "1_and_5_Hybrid_Classic_Authority",
+  "color_palette": {
+    "primary": "#1A2547",
+    "primary_hover": "#263563",
+    "secondary_gold": "#D4AF37",
+    "secondary_gold_hover": "#E6C557",
+    "background_base": "#F9F8F6",
+    "surface": "#FFFFFF",
+    "text_primary": "#0A1128",
+    "text_secondary": "#475569",
+    "border_subtle": "rgba(26, 37, 71, 0.1)"
+  },
+  "typography": {
+    "heading_font": "Cormorant Garamond",
+    "body_font": "IBM Plex Sans",
+    "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-none font-medium",
+    "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight font-medium",
+    "h3": "text-xl sm:text-2xl font-medium",
+    "body_text": "text-base leading-relaxed",
+    "small_label": "text-sm tracking-[0.2em] uppercase font-semibold"
+  },
+  "layout_spacing": {
+    "section_padding": "py-24 md:py-32",
+    "container": "max-w-7xl mx-auto px-6 md:px-12",
+    "bento_gap": "gap-8 md:gap-12",
+    "card_padding": "p-8 md:p-12"
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#1A2547] text-[#F9F8F6] px-8 py-4 rounded-none border border-[#1A2547] hover:bg-[#D4AF37] hover:text-[#1A2547] hover:border-[#D4AF37] transition-all duration-300 font-medium",
+      "outline": "bg-transparent text-[#1A2547] px-8 py-4 rounded-none border border-[#1A2547] hover:bg-[#1A2547] hover:text-[#F9F8F6] transition-all duration-300 font-medium"
+    },
+    "cards": {
+      "practice_area": "bg-[#FFFFFF] border border-[rgba(26,37,71,0.1)] p-8 shadow-sm hover:shadow-lg transition-shadow duration-300 group",
+      "team_member": "bg-[#F9F8F6] border border-[rgba(26,37,71,0.05)] overflow-hidden"
+    },
+    "disclaimer_modal": {
+      "overlay": "fixed inset-0 z-50 bg-[#1A2547]/80 backdrop-blur-sm flex items-center justify-center p-4",
+      "content": "bg-[#F9F8F6] p-8 md:p-12 max-w-3xl w-full border border-[#D4AF37] shadow-2xl relative"
+    }
+  },
+  "pages": {
+    "home": {
+      "hero_slideshow": "6-image framer-motion/swiper slideshow filling 80vh. Dark overlay (bg-black/40) over images. Centered large Serif text in White with Gold accent. Clear CTA button.",
+      "intro_section": "Generous padding, elegant large serif typography introducing the firm's legacy. Asymmetric layout: 1 column large text, 1 column smaller descriptive text.",
+      "practice_areas_preview": "CSS Grid (grid-cols-1 md:grid-cols-3) showing top practice areas. Hover effects highlighting the Gold accent.",
+      "team_preview": "3-column grid highlighting the 3 partners.",
+      "cta_section": "Solid Navy background with Gold text, driving users to the Query Form.",
+      "ipo_experience_showcase": "A bento-style numeric grid showcasing IPO and transaction highlights, using strong contrast and large numbers."
+    },
+    "about": {
+      "layout": "Editorial-style split layouts. Text-heavy but heavily padded. Include firm story, values, and approach."
+    },
+    "practice_areas": {
+      "layout": "Detailed grid or list mapping out the 5 main areas. Each area gets its own substantial card or section with subtle line dividers."
+    },
+    "team": {
+      "layout": "Large portrait images for Kapil Lalwani, Prachi Datta, Swastika Upadhyay. Accompanying text detailing their qualifications and roles. Structured symmetrically."
+    },
+    "locations": {
+      "layout": "Google Map iframe embedded at the top spanning full width (h-[400px]). Below, a clean multi-column text list of presence locations."
+    },
+    "contact": {
+      "layout": "Two columns: Left side contains firm contact details and a classic aesthetic. Right side contains customized Shadcn Query Form."
+    },
+    "admin_dashboard": {
+      "layout": "Sterile, highly legible dashboard. White background, Navy accents. Shadcn Table component showing query submissions. Card-less flat design."
+    }
+  },
+  "media": {
+    "logo": "https://customer-assets.emergentagent.com/job_legal-shield-partner/artifacts/xszunn0b_image.png",
+    "slideshow_images": [
+      {
+        "url": "https://images.unsplash.com/photo-1774898988393-5c752e4d55e9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDZ8MHwxfHNlYXJjaHwyfHxnYXZlbCUyMHNjYWxlcyUyMG9mJTIwanVzdGljZSUyMGNvdXJ0cm9vbSUyMGxhdyUyMGJvb2tzfGVufDB8fHx8MTc4MTY4NDA5NHww&ixlib=rb-4.1.0&q=85",
+        "alt": "Statue of justice and gavel"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1772096168169-1b69984d2cfc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDZ8MHwxfHNlYXJjaHw0fHxnYXZlbCUyMHNjYWxlcyUyMG9mJTIwanVzdGljZSUyMGNvdXJ0cm9vbSUyMGxhdyUyMGJvb2tzfGVufDB8fHx8MTc4MTY4NDA5NHww&ixlib=rb-4.1.0&q=85",
+        "alt": "Lady justice and gavel"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1618771623063-6c3faa854a61?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDZ8MHwxfHNlYXJjaHwzfHxnYXZlbCUyMHNjYWxlcyUyMG9mJTIwanVzdGljZSUyMGNvdXJ0cm9vbSUyMGxhdyUyMGJvb2tzfGVufDB8fHx8MTc4MTY4NDA5NHww&ixlib=rb-4.1.0&q=85",
+        "alt": "Judges gavel and open book"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1603796846097-bee99e4a601f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NjZ8MHwxfHNlYXJjaHwxfHxsYXd5ZXJzJTIwaW4lMjBzdWl0cyUyMG1lZXRpbmclMjBzaWduaW5nJTIwY29udHJhY3R8ZW58MHx8fHwxNzgxNjg0MDk0fDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Lawyers reviewing paper"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1549923746-c502d488b3ea?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NjZ8MHwxfHNlYXJjaHw0fHxsYXd5ZXJzJTIwaW4lMjBzdWl0cyUyMG1lZXRpbmclMjBzaWduaW5nJTIwY29udHJhY3R8ZW58MHx8fHwxNzgxNjg0MDk0fDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Lawyers shaking hands"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1664463760781-f159dfe3af30?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NjZ8MHwxfHNlYXJjaHwzfHxsYXd5ZXJzJTIwaW4lMjBzdWl0cyUyMG1lZXRpbmclMjBzaWduaW5nJTIwY29udHJhY3R8ZW58MHx8fHwxNzgxNjg0MDk0fDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Signing document at desk"
+      }
+    ],
+    "team_portraits": [
+      {
+        "name": "Kapil Lalwani",
+        "url": "https://images.unsplash.com/photo-1600878459138-e1123b37cb30?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1Mjh8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjBjb3Jwb3JhdGUlMjBoZWFkc2hvdCUyMHBvcnRyYWl0fGVufDB8fHx8MTc4MTY4NDA5NHww&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "name": "Prachi Datta",
+        "url": "https://images.unsplash.com/photo-1685760259914-ee8d2c92d2e0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1Mjh8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBjb3Jwb3JhdGUlMjBoZWFkc2hvdCUyMHBvcnRyYWl0fGVufDB8fHx8MTc4MTY4NDA5NHww&ixlib=rb-4.1.0&q=85"
+      },
+      {
+        "name": "Swastika Upadhyay",
+        "url": "https://images.pexels.com/photos/11655430/pexels-photo-11655430.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    ]
+  },
+  "content": {
+    "disclaimer_text": "The Bar Council of India rules prohibit Advocates from advertising or soliciting work in any form or manner. By accessing the Legal Shield Partners website, you acknowledge and agree that:\n\n• This website and its contents are for informational purposes only and are not in the nature of solicitation, advertisement, or inducement.\n• Any information provided here does not constitute legal advice and should not be relied upon as such.\n• Accessing this website does not create an attorney-client relationship between you and Legal Shield Partners.\n• You confirm that you have voluntarily sought information about Legal Shield Partners for your own use and that there has been no solicitation, advertisement, or inducement from Legal Shield Partners, its partners, or its members.\n\nIf you do not agree, please do not proceed further.",
+    "practice_areas": [
+      "Civil, Criminal & Commercial Litigation",
+      "Banking & Finance",
+      "Corporate Advisory & Capital Markets",
+      "Government Tendering & Contracts",
+      "Employment & POSH Advisory"
+    ],
+    "locations": [
+      "Delhi HQ",
+      "Jaipur",
+      "Varanasi",
+      "Dehradun",
+      "Ramnagar",
+      "Chandigarh",
+      "Gandhinagar"
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Install and use 'lucide-react' for icons.",
+    "Use 'framer-motion' for the 6-image hero slideshow and smooth page transitions.",
+    "Do NOT use HTML `<input>` or `<select>` for the Contact/Query form. Use Shadcn UI components heavily customized with the defined color palette.",
+    "On initial load, display the Disclaimer Modal overlay with the provided disclaimer_text. The user MUST click an 'I Agree' button to dismiss it and view the site.",
+    "Ensure all interactive elements have 'data-testid' attributes (e.g., 'data-testid=\"agree-disclaimer-btn\"').",
+    "Admin Dashboard should use a customized Shadcn Table component. The layout should be cardless, sharp, and highly functional, representing 'The Control Room' grid mode.",
+    "Always apply optical alignment over geometrical alignment.",
+    "Do not use generic 'Inter' or 'Roboto' for headings; apply the chosen 'Cormorant Garamond' editorial serif for all headings and 'IBM Plex Sans' for body text.",
+    "Do not use full screen gradients. Use solid structural grayscale or navy backgrounds with high contrast."
+  ]
+}
