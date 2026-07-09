@@ -1,52 +1,42 @@
-import { useEffect } from "react";
 import "@/App.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import axios from "axios";
-import { HOME } from "@/constants/testIds";
+import { Toaster } from "sonner";
 
-const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
-const API = `${BACKEND_URL}/api`;
+import Layout from "@/components/Layout";
+import DisclaimerModal from "@/components/DisclaimerModal";
 
-const Home = () => {
-  const helloWorldApi = async () => {
-    try {
-      const response = await axios.get(`${API}/`);
-      console.log(response.data.message);
-    } catch (e) {
-      console.error(e, `errored out requesting / api`);
-    }
-  };
+import Home from "@/pages/Home";
+import About from "@/pages/About";
+import PracticeAreas from "@/pages/PracticeAreas";
+import Team from "@/pages/Team";
+import Locations from "@/pages/Locations";
+import Contact from "@/pages/Contact";
+import AdminLogin from "@/pages/AdminLogin";
+import AdminDashboard from "@/pages/AdminDashboard";
 
-  useEffect(() => {
-    helloWorldApi();
-  }, []);
-
+function PublicShell({ children }) {
   return (
-    <div>
-      <header className="App-header">
-        <a
-          data-testid={HOME.emergentLink}
-          className="App-link"
-          href="https://emergent.sh"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img src="https://avatars.githubusercontent.com/in/1201222?s=120&u=2686cf91179bbafbc7a71bfbc43004cf9ae1acea&v=4" />
-        </a>
-        <p className="mt-5">Building something incredible ~!</p>
-      </header>
-    </div>
+    <>
+      <DisclaimerModal />
+      <Layout>{children}</Layout>
+    </>
   );
-};
+}
 
 function App() {
   return (
     <div className="App">
       <BrowserRouter>
+        <Toaster position="bottom-right" theme="light" />
         <Routes>
-          <Route path="/" element={<Home />}>
-            <Route index element={<Home />} />
-          </Route>
+          <Route path="/" element={<PublicShell><Home /></PublicShell>} />
+          <Route path="/about" element={<PublicShell><About /></PublicShell>} />
+          <Route path="/practice-areas" element={<PublicShell><PracticeAreas /></PublicShell>} />
+          <Route path="/team" element={<PublicShell><Team /></PublicShell>} />
+          <Route path="/locations" element={<PublicShell><Locations /></PublicShell>} />
+          <Route path="/contact" element={<PublicShell><Contact /></PublicShell>} />
+          <Route path="/admin/login" element={<AdminLogin />} />
+          <Route path="/admin" element={<AdminDashboard />} />
         </Routes>
       </BrowserRouter>
     </div>
