@@ -3,7 +3,7 @@ const team = [
     name: "Kapil Lalwani",
     role: "Senior Partner · Advocate",
     enrol: "D-4360/2010",
-    img: "https://customer-assets-wrfwihn1.emergentagent.net/job_legal-shield-partner/artifacts/wcy6ymzc_image.png",
+    img: "https://customer-assets-wrfwihn1.emergentagent.net/job_legal-shield-partner/artifacts/oa915n3j_image.png",
     bio: "Former Law Clerk to Hon'ble Mr. Justice (Retd.) Dalveer Bhandari, Supreme Court of India. Formerly associated with Mr. Sidharth Luthra, Former ASG of India.",
     exp: [
       "Practising before the Supreme Court of India & Delhi High Court",
@@ -30,7 +30,7 @@ const team = [
     name: "Navendu Upadhyay",
     role: "Senior Consultant",
     enrol: "Litigation & Advisory",
-    img: "https://customer-assets-wrfwihn1.emergentagent.net/job_legal-shield-partner/artifacts/oa915n3j_image.png",
+    img: "https://customer-assets-wrfwihn1.emergentagent.net/job_legal-shield-partner/artifacts/wcy6ymzc_image.png",
     bio: "Senior consultant to the firm with deep experience across litigation strategy, institutional advisory and dispute management.",
     exp: [
       "Litigation strategy & courtroom advisory",
