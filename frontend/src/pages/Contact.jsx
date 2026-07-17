@@ -66,8 +66,7 @@ export default function Contact() {
             Every consultation is reviewed by a partner. Share the essentials below and a member of our team will revert within one business day.
           </p>
           <div className="mt-10 space-y-6">
-            <Detail icon={MapPin} title="Head Office" body={"R-501, Basement, New Rajinder Nagar,\nNew Delhi – 110060"} />
-            <Detail icon={MapPin} title="Branch Office" body={"J-423, New Rajinder Nagar,\nNew Delhi – 110060"} />
+            <Detail icon={MapPin} title="Head Office" body={"J-423, Pocket J, New Rajinder Nagar,\nNew Delhi – 110060"} />
             <Detail icon={Phone} title="Telephone" body={"+91 98108 11211\n+91 88004 94716"} />
             <Detail icon={Mail} title="Email" body="legalshieldpartners501@gmail.com" />
           </div>

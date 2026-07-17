@@ -24,15 +24,11 @@ export default function About() {
           </p>
         </div>
         <aside className="md:col-span-4 md:col-start-9 border-l border-[#1A2547]/15 pl-8">
-          <p className="eyebrow text-[#D4AF37]">Headquarters</p>
+          <p className="eyebrow text-[#D4AF37]">Head Office</p>
           <p className="mt-3 text-[#0A1128]">
-            R-501, Basement,<br />
+            J-423, Pocket J,<br />
             New Rajinder Nagar,<br />
             New Delhi – 110060
-          </p>
-          <p className="eyebrow text-[#D4AF37] mt-8">Branch</p>
-          <p className="mt-3 text-[#0A1128]">
-            J-423, New Rajinder Nagar,<br />New Delhi – 110060
           </p>
           <p className="eyebrow text-[#D4AF37] mt-8">Established</p>
           <p className="mt-3 font-serif-lsp text-4xl text-[#1A2547]">2019</p>

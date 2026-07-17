@@ -144,13 +144,21 @@ export default function Locations() {
       <div className="mt-20">
         <p className="eyebrow text-[#1A2547]/60">Delhi Head Office</p>
         <h2 className="font-serif-lsp text-3xl md:text-4xl text-[#0A1128] mt-2">
-          R-501, Basement, New Rajinder Nagar, New Delhi – 110060
+          J-423, Pocket J, New Rajinder Nagar, New Delhi – 110060
         </h2>
         <div className="h-px w-16 bg-[#D4AF37] my-6" />
+        <a
+          href="https://maps.app.goo.gl/N9nLTPQjAEe1bXRYA"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-2 mb-6 text-[#1A2547] hover:text-[#D4AF37] transition-colors text-xs tracking-[0.2em] uppercase font-semibold"
+        >
+          <MapPin className="w-4 h-4" /> Get Directions
+        </a>
         <div className="aspect-[16/9] w-full border border-[#1A2547]/15 overflow-hidden">
           <iframe
-            title="Legal Shield Partners — New Delhi office"
-            src="https://www.google.com/maps?q=New+Rajinder+Nagar,+New+Delhi+110060&output=embed"
+            title="Legal Shield Partners — Pocket J, New Rajinder Nagar"
+            src="https://maps.google.com/maps?q=28.6385606,77.1776331&z=17&hl=en&output=embed"
             width="100%"
             height="100%"
             style={{ border: 0 }}

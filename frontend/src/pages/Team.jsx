@@ -3,7 +3,7 @@ const team = [
     name: "Kapil Lalwani",
     role: "Senior Partner · Advocate",
     enrol: "D-4360/2010",
-    img: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=1000&q=80",
+    img: "https://customer-assets-wrfwihn1.emergentagent.net/job_legal-shield-partner/artifacts/wcy6ymzc_image.png",
     bio: "Former Law Clerk to Hon'ble Mr. Justice (Retd.) Dalveer Bhandari, Supreme Court of India. Formerly associated with Mr. Sidharth Luthra, Former ASG of India.",
     exp: [
       "Practising before the Supreme Court of India & Delhi High Court",
@@ -13,24 +13,10 @@ const team = [
     ],
   },
   {
-    name: "Prachi Datta",
-    role: "Partner · Attorney (NY & India)",
-    enrol: "LL.M., The University of Chicago Law School",
-    img: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=1000&q=80",
-    bio: "Adjunct Faculty — Corporate & M&A Laws at Jindal Global Law School. External Legal Counsel — Thought Arbitrage Consultancy.",
-    exp: [
-      "M&A, Corporate Structuring & Cross-border Transactions",
-      "FDI, FEMA & IPO Due Diligence",
-      "Whistleblower & Compliance Framework Advisory",
-      "Shareholders', share subscription and investment agreements",
-      "Transaction documentation for private equity and strategic investments",
-    ],
-  },
-  {
     name: "Swastika Upadhyay",
     role: "Managing Partner · Advocate",
     enrol: "D-5602/2019",
-    img: "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=1000&q=80",
+    img: "https://customer-assets-wrfwihn1.emergentagent.net/job_legal-shield-partner/artifacts/t43uhkh9_image.png",
     bio: "Heads firm operations and the corporate retainer practice. Litigation & compliance advisory across regulated sectors.",
     exp: [
       "Legal Retainer — Star Imaging & Path Lab Ltd., AS Kidney Hospital, Sindhi Council of India",
@@ -40,6 +26,25 @@ const team = [
       "Corporate governance & compliance monitoring",
     ],
   },
+  {
+    name: "Navendu Upadhyay",
+    role: "Senior Consultant",
+    enrol: "Litigation & Advisory",
+    img: "https://customer-assets-wrfwihn1.emergentagent.net/job_legal-shield-partner/artifacts/oa915n3j_image.png",
+    bio: "Senior consultant to the firm with deep experience across litigation strategy, institutional advisory and dispute management.",
+    exp: [
+      "Litigation strategy & courtroom advisory",
+      "Institutional & retainer advisory",
+      "Dispute management and resolution",
+      "Client counsel across commercial and civil matters",
+    ],
+  },
+];
+
+const associates = [
+  { name: "Himanshu Marodia", role: "Junior Associate Partner" },
+  { name: "Sahil Bansali", role: "Junior Associate Partner" },
+  { name: "Raghav Agarwal", role: "Junior Associate Partner" },
 ];
 
 export default function Team() {
@@ -81,6 +86,23 @@ export default function Team() {
             </div>
           </div>
         ))}
+      </div>
+
+      {/* Associate partners */}
+      <div className="mt-24 border-t border-[#1A2547]/15 pt-16">
+        <p className="eyebrow text-[#1A2547]/60">Associates</p>
+        <h2 className="font-serif-lsp text-4xl md:text-5xl text-[#0A1128] mt-3">
+          Junior Associate Partners.
+        </h2>
+        <div className="h-px w-16 bg-[#D4AF37] my-8" />
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-px bg-[#1A2547]/10">
+          {associates.map((a, i) => (
+            <div key={i} className="bg-[#F9F8F6] p-8">
+              <p className="font-serif-lsp text-3xl text-[#0A1128]">{a.name}</p>
+              <p className="eyebrow text-[#D4AF37] mt-3">{a.role}</p>
+            </div>
+          ))}
+        </div>
       </div>
     </div>
   );

@@ -162,11 +162,7 @@ function Footer() {
         <div>
           <p className="eyebrow text-[#D4AF37]">Visit</p>
           <p className="mt-4 text-sm leading-relaxed">
-            Head Office: R-501, Basement, New Rajinder Nagar, New Delhi – 110060
-            <br />
-            <span className="text-[#F9F8F6]/60">
-              Branch: J-423, New Rajinder Nagar, New Delhi – 110060
-            </span>
+            Head Office: J-423, Pocket J, New Rajinder Nagar, New Delhi – 110060
           </p>
         </div>
         <div>

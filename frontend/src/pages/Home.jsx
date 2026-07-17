@@ -11,16 +11,9 @@ const areas = [
 ];
 
 const partners = [
-  { name: "Kapil Lalwani", role: "Senior Partner", credential: "Advocate · D-4360/2010", img: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80" },
-  { name: "Prachi Datta", role: "Partner", credential: "NY & India Qualified · LL.M., University of Chicago", img: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=800&q=80" },
-  { name: "Swastika Upadhyay", role: "Managing Partner", credential: "Advocate · D-5602/2019", img: "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=800&q=80" },
-];
-
-const ipos = [
-  { client: "Star Imaging & Path Lab Ltd.", note: "Listed on BSE (SME-IPO)", tag: "Healthcare" },
-  { client: "Sunrays Engineers Ltd.", note: "NSE — DRHP filed 14.02.2026", tag: "Engineering" },
-  { client: "GEF Capital", note: "Selling shareholder — Premier Energies IPO", tag: "Capital Markets" },
-  { client: "Mars Veterinary Health", note: "Investment into Crown Veterinary Services", tag: "M&A" },
+  { name: "Kapil Lalwani", role: "Senior Partner", credential: "Advocate · D-4360/2010", img: "https://customer-assets-wrfwihn1.emergentagent.net/job_legal-shield-partner/artifacts/wcy6ymzc_image.png" },
+  { name: "Swastika Upadhyay", role: "Managing Partner", credential: "Advocate · D-5602/2019", img: "https://customer-assets-wrfwihn1.emergentagent.net/job_legal-shield-partner/artifacts/t43uhkh9_image.png" },
+  { name: "Navendu Upadhyay", role: "Senior Consultant", credential: "Litigation & Advisory", img: "https://customer-assets-wrfwihn1.emergentagent.net/job_legal-shield-partner/artifacts/oa915n3j_image.png" },
 ];
 
 export default function Home() {
@@ -108,33 +101,6 @@ export default function Home() {
           <Link to="/team" className="inline-flex items-center gap-2 text-[#1A2547] hover:text-[#D4AF37] text-sm tracking-[0.2em] uppercase font-semibold">
             Full team <ArrowRight className="w-4 h-4" />
           </Link>
-        </div>
-      </section>
-
-      {/* IPO Experience */}
-      <section className="bg-[#F9F8F6] border-y border-[#1A2547]/10 py-24 md:py-32">
-        <div className="max-w-7xl mx-auto px-6 md:px-12">
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-10 mb-14">
-            <div className="md:col-span-5">
-              <p className="eyebrow text-[#1A2547]/60">Track Record</p>
-              <h2 className="font-serif-lsp text-4xl md:text-5xl text-[#0A1128] mt-3 leading-tight">
-                IPO &amp; transaction experience.
-              </h2>
-            </div>
-            <p className="md:col-span-6 md:col-start-7 text-[#475569] leading-relaxed text-lg">
-              Selected engagements where we advised on disclosure, due diligence,
-              transaction structuring and investor representation.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-px bg-[#1A2547]/10">
-            {ipos.map((x, i) => (
-              <div key={i} className="bg-[#F9F8F6] p-10 hover:bg-[#FFFFFF] transition-colors">
-                <p className="eyebrow text-[#D4AF37]">{x.tag}</p>
-                <h3 className="font-serif-lsp text-3xl text-[#0A1128] mt-3">{x.client}</h3>
-                <p className="text-sm text-[#475569] mt-3">{x.note}</p>
-              </div>
-            ))}
-          </div>
         </div>
       </section>
 
